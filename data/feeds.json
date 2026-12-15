@@ -1,14 +1,581 @@
 {
-  "generated": "2026-12-07T23:28:05.026512+00:00",
-  "item_count": 177,
+  "generated": "2026-12-15T07:12:00.429415+00:00",
+  "item_count": 166,
   "cutoff_days": 35,
   "items": [
     {
-      "title": "Hunter shot by another hunter in Western Carolina",
-      "link": "https://www.wspa.com/news/hunter-shot-by-another-hunter-in-western-carolina/",
-      "published": "2026-12-07T23:18:45",
-      "description": "The North Carolina Wildlife Law Enforcement shared new information about a severe hunting incident on November 27, while reminding hunters to always positively identify their target before firing, especially during low-light conditions near the beginning and end of legal hunting hours.",
+      "title": "8-year-old with rare brain tumor lives out dream weekend at Clemson",
+      "link": "https://www.wspa.com/news/local-news/kinsley-bouknight-clemson-tigers/",
+      "published": "2026-12-15T03:40:33",
+      "description": "An 8-year-old girl living with a rare brain tumor got the chance to live out her dreams at Clemson University, creating unforgettable memories with the Tigers.",
       "source": "WSPA 7News"
+    },
+    {
+      "title": "Upstate school district selects longtime educator as next superintendent",
+      "link": "https://www.wspa.com/news/local-news/eric-williams-pickens-superintendent/",
+      "published": "2026-12-15T03:20:05",
+      "description": "The School District of Pickens County announced Monday that its Board of Trustees selected Eric Williams as its next superintendent.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Violent crime in South Carolina drops, SLED reports",
+      "link": "https://www.wspa.com/news/south-carolina-violent-crime-down/",
+      "published": "2026-12-15T02:50:52",
+      "description": "SLED says findings from charging data show lower violent crime offenses in South Carolina for the fifth year in a row.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Any nice places open on",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2238005996810859/",
+      "published": "2026-12-15T02:47:48",
+      "description": "Any nice places open on Christmas Day?",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "1 dead, 1 injured in Spartanburg County crash, SCHP says",
+      "link": "https://www.wspa.com/news/brockman-mcclimon-road-collision-schp/",
+      "published": "2026-12-15T02:39:24",
+      "description": "The South Carolina Highway Patrol reported a deadly collision that occurred in Spartanburg County on Monday afternoon.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Deadly shooting reported in Greenville County, coroner says",
+      "link": "https://www.wspa.com/news/local-news/kirby-drive-shoot-investigation/",
+      "published": "2026-12-15T02:11:19",
+      "description": "7NEWS contacted the Travelers Rest Police Department for additional information but has not received a response.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Man injured, suspect in custody at Greenville Co. apartment complex shooting",
+      "link": "https://www.wspa.com/news/one-injured-in-shooting-at-greenville-co-apartment-complex/",
+      "published": "2026-12-15T01:53:58",
+      "description": "GREENVILLE COUNTY, S.C. (WSPA) - Deputies are investigating a shooting that left one person injured at an apartment complex. According to the Greenville County Sheriff's Office deputies responded to The Assembly Apartments on Assembly View Circle around 6:30 p.m. Deputies say they found a man shot at least once. Greenville County dispatch tells us he [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "'Tis the season for holiday festivities at Spartanburg Co. parks",
+      "link": "https://www.wspa.com/news/local-news/tis-the-season-for-holiday-festivities-at-spartanburg-co-parks/",
+      "published": "2026-12-15T01:30:12",
+      "description": "SPARTANBURG COUNTY, S.C. (WSPA) - Spartanburg Parks is hosting free holiday-themed family events this week at Cleveland Park.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Upstate jail officer charged with providing contraband to inmates",
+      "link": "https://www.wspa.com/news/local-news/upstate-jail-officer-charged-with-providing-contraband-to-inmates/",
+      "published": "2026-12-15T00:01:03",
+      "description": "A corrections officer at the Greenwood County jail has been arrested after investigators said his body camera showed him providing contraband to inmates",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Rain moves out of the area",
+      "link": "https://www.wspa.com/weather/rain-ends-tuesday-upstate/",
+      "published": "2026-12-14T23:46:41",
+      "description": "Rain will be ending by early Tuesday morning. Through the rest of the week, most days will have sunshine with a few passing clouds.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Data center developer hands out nearly $1.7M in community payments in Spartanburg Co.",
+      "link": "https://www.wspa.com/news/data-center-developer-hands-out-nearly-1-7m-in-community-payments-in-spartanburg-co/",
+      "published": "2026-12-14T23:45:49",
+      "description": "SPARTANBURG COUNTY, S.C. (WSPA) -\u2013 Before voting on the third readings of three AIB data center proposals Monday, Spartanburg County Council presented the first set of community benefit payments from the data center developer to local organizations. Community benefit payments are various amounts of investments from AIB Data Centers that will be distributed to non-profits [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Senate advances farm bill that delays SNAP cuts",
+      "link": "https://www.wspa.com/news/national/senate-advances-farm-bill-that-delays-snap-cuts/",
+      "published": "2026-12-14T23:39:35",
+      "description": "The Senate voted overwhelmingly Monday to advance a five-year reauthorization of farm programs that would delay cuts to the federal Supplemental Nutrition Assistance Program (SNAP) for two years in a major concession to Democrats. The Senate voted 83-6 on a procedural motion to advance the legislation, which Senate Majority Leader John Thune (R-S.D.) plans to [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Upstate man arrested in alleged child abduction attempt in North Charleston",
+      "link": "https://www.wspa.com/news/mauldin-man-arrested-luring-girls/",
+      "published": "2026-12-14T23:38:35",
+      "description": "A Mauldin man was arrested Wednesday after officers said he attempted to lure two juvenile girls to his car, police said.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Spartanburg Area Economic Developments",
+      "link": "https://forum.urbanplanet.org/topic/41817-spartanburg-area-economic-developments/?do=findComment&comment=2002837",
+      "published": "2026-12-14T23:38:18",
+      "description": "This is interesting: County Council will vote tonight (meeting in-progress as I type) on potentially setting up a designated fund with the Spartanburg County Foundation for community benefit payments.  It would \"house, invest, and distribute the proceeds of community benefit payments from data center developers locating in Spartanburg County for the benefit of its residents.\"   This Data Center Community Benefits Fund would be devoted primarily to workforce training, education partnerships, broa",
+      "source": "Urban Planet Spartanburg"
+    },
+    {
+      "title": "Rhema Soul Cuisine:Catering Menu For",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237856643492461/",
+      "published": "2026-12-14T23:12:26",
+      "description": "Rhema Soul Cuisine:Catering Menu\nFor Holiday Parties & Family Gatherings \nLet Us Cater for you \ud83c\udf84",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Clemson defensive end Will Heldt declares for NFL Draft",
+      "link": "https://www.wspa.com/sports/clemson-defensive-end-will-heldt-declares-for-nfl-draft/",
+      "published": "2026-12-14T22:59:00",
+      "description": "Clemson defensive end Will Heldt declared for the 2027 NFL Draft on Monday, according to his agent, Randy M. Fisher, per ESPN's Pete Thamel. Heldt is projected as a top-50 selection in the upcoming draft after leading the ACC with 15.5 tackles for loss this season. He finishes his collegiate career with 42 tackles for loss and 19.5 sacks across four seasons at Clemson and Purdue.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "South Carolina Education Oversight Committee reviews recent scholarship fund",
+      "link": "https://www.wspa.com/news/south-carolina-education-oversight-committee-reviews-recent-scholarship-fund/",
+      "published": "2026-12-14T22:40:48",
+      "description": "The South Carolina Education Oversight Committee gathered in Columbia to go over the state Scholarship Education Trust Fund.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "House to consider new votes on amended college sports bill that would cap coach buyouts",
+      "link": "https://www.wspa.com/news/house-to-consider-new-votes-on-amended-college-sports-bill-that-would-cap-coach-buyouts/",
+      "published": "2026-12-14T22:31:13",
+      "description": "The House Rules Committee on Monday agreed to a hold a procedural vote this week on an amended version of the Protect College Sports Act (PCSA), a controversial bill seeking to regulate the business of college sports, which failed to secure a full floor vote in the chamber last week.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+      "link": "https://www.wspa.com/news/national/ap-supreme-court-rebuffs-challenge-to-laws-requiring-ten-commandments-in-public-schools/",
+      "published": "2026-12-14T22:28:35",
+      "description": "WASHINGTON (AP) \u2014 The Supreme Court on Monday left in place state laws requiring public schools to display the Ten Commandments in Texas and Louisiana, turning down appeals arguing that the laws violate the separation of church and state. Families in both states had challenged the classroom displays under the First Amendment. The states countered [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Tonight's City Council meeting will be livestreamed at the link below starting at 5:30 PM:  https://www.cityofspartanbur...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0Kx744xzuc1WDKZM2phxf2VKHm745poE1pZLxLHBPKpjinpoFecebTUboeVWTXSgDl",
+      "published": "2026-12-14T22:16:08",
+      "description": "Tonight's City Council meeting will be livestreamed at the link below starting at 5:30 PM: https://www.cityofspartanburg.org/316/City-Council",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Man charged with manslaughter in deadly WNC shopping center shooting",
+      "link": "https://www.wspa.com/news/man-charged-with-manslaughter-in-deadly-wnc-shopping-center-shooting/",
+      "published": "2026-12-14T22:07:56",
+      "description": "Spindale, N.C. (WSPA) - A man has been charged with voluntary manslaughter in connection with a deadly shooting at a Spindale shopping center in October, according to police. Spindale Police said a grand jury indicted Jayrhen Lamar Burris on Dec. 11. Burris was taken into custody Monday. Police said Burris shot and killed Wesley Tracy [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Florence County deputy permanently denied law enforcement certification eligibility following misconduct case",
+      "link": "https://www.wspa.com/news/state-news/south-carolina-officer-certification-denied/",
+      "published": "2026-12-14T21:57:27",
+      "description": "The South Carolina Law Enforcement Training Council unanimously voted Monday to permanently deny a Florence County law enforcement officer eligibility for certification following allegations that he misled internal affairs investigators about his handling of an assault investigation.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Man dies following medical emergency at Greenville County jail",
+      "link": "https://www.wspa.com/news/top-stories/greenville-county-inmate-dies/",
+      "published": "2026-12-14T20:58:17",
+      "description": "Investigators say an inmate's cause and manner of death remain under investigation after a medical emergency at the Greenville County Detention Center Sunday.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "New exhibit showing artifacts from the Titanic opens soon at Biltmore",
+      "link": "https://www.wspa.com/news/top-stories/new-exhibit-showing-artifacts-from-the-titanic-opens-soon-at-biltmore/",
+      "published": "2026-12-14T20:36:56",
+      "description": "A new exhibit opening later this month at The Biltmore in Asheville will feature items from The Titanic.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Does anyone know of someone",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237719193506206/",
+      "published": "2026-12-14T20:26:40",
+      "description": "Does anyone know of someone possibly buying the closed Habit Restaurant building on W O Ezell Blvd.",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Upstate man accused of breaking into woman's apartment, assaulting her",
+      "link": "https://www.wspa.com/news/local-news/upstate-man-accused-of-breaking-into-womans-apartment-assaulting-her/",
+      "published": "2026-12-14T20:08:07",
+      "description": "OCONEE COUNTY, S.C. (WSPA) \u2013 A Seneca man remains behind bars after deputies said he entered a woman's apartment without permission and assaulted her. According to the Oconee County Sheriff's Office, 27-year-old Steven Tyler Shumpert was arrested Friday, Dec. 11, on charges of first-degree burglary and first-degree assault & battery. Deputies responded to the Gail [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "What is 'AI face,' and why are surgeons cautioning patients?",
+      "link": "https://www.wspa.com/news/national/what-is-ai-face-and-why-are-surgeons-cautioning-patients/",
+      "published": "2026-12-14T20:05:29",
+      "description": "\"Historically, patients have typically described their aesthetic goals and concerns in more general terms and/or they might bring in 'wish pics.'\"",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "LaNorris Sellers to return for final season at USC, per ESPN report",
+      "link": "https://www.wspa.com/sports/usc/sellers-to-return-for-final-season-at-usc-per-espn-report/",
+      "published": "2026-12-14T19:50:01",
+      "description": "SPARTANBURG, SC (WSPA) - LaNorris Sellers will return for a final season of eligibility at South Carolina, ESPN's Pete Thamel reported Monday. His return to Columbia gives him a chance to leave as one of the school\u2019s all-time leaders, as he\u2019s No. 5 in passing yards (7,369) and No. 4 in TD passes (51).",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "SC lawmakers push SLED to maintain state hemp laws, ignore federal ban",
+      "link": "https://www.wspa.com/news/sc-lawmakers-push-sled-to-maintain-state-hemp-laws-ignore-federal-ban/",
+      "published": "2026-12-14T19:43:29",
+      "description": "SOUTH CAROLINA (WCBD)\u2014South Carolina lawmakers on Friday urged the South Carolina Law Enforcement Division to continue enforcing the state's hemp laws as written and to ignore new federal hemp restrictions. Officials said the new federal restrictions would affect hemp farmers, businesses, and those who operate in compliance with state law. The request came in the [...]",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Rick Erwin Dining Group donates $10K to Shriners Children\u2019s Greenville",
+      "link": "https://upstatebusinessjournal.com/business-news/rick-erwin-dining-group-donates-10k-to-shriners-childrens-greenville/",
+      "published": "2026-12-14T19:30:56",
+      "description": "The donation is a part of Rick Erwin Dining Group\u2019s Crab Cakes for a Cause program. The post Rick Erwin Dining Group donates $10K to Shriners Children\u2019s Greenville appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "Gorditas de nata tradicionales Mexicanas!",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237633623514763/",
+      "published": "2026-12-14T18:28:57",
+      "description": "Gorditas de nata tradicionales Mexicanas!",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Definitely my go to at",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237618500182942/",
+      "published": "2026-12-14T18:10:55",
+      "description": "Definitely my go to at Apple Bees.",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Pet of the Week: Donner",
+      "link": "https://www.wspa.com/news/local-news/pet-of-the-week-donner/",
+      "published": "2026-12-14T17:41:24",
+      "description": "This week's Pet of the Week of a three-month-old cat named Donner.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Judge rules 17-year-old charged in Brooklyn subway killing should be tried as an adult",
+      "link": "https://www.wspa.com/news/national/ap-us-news/judge-rules-17-year-old-charged-in-brooklyn-subway-killing-should-be-tried-in-adult-court/",
+      "published": "2026-12-14T17:13:29",
+      "description": "A 17-year-old facing murder charges in the fatal beating of a Chinese immigrant in the New York City subway will be tried in adult court after he was blamed by a prosecutor Monday as the \u201cprimary antagonist\u201d in the killing, which sparked outrage in Asia and drew protests in major cities across the U.S. and Europe.",
+      "source": "WSPA 7News"
+    },
+    {
+      "title": "Power Up Spartanburg announces small business incubator participants",
+      "link": "https://upstatebusinessjournal.com/economic-development/power-up-spartanburg-announces-small-business-incubator-participants/",
+      "published": "2026-12-14T16:49:54",
+      "description": "A new incubator and entrepreneurial hub is being built along the Mary Black Rail Trail. The post Power Up Spartanburg announces small business incubator participants appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "Chesnee and its community leaders are focused on planning for the future while protecting the qualities that make it fee...",
+      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid032ae3Kg8Yh9Tvm6Z137WUhfC1yiGvk8ZSYuj5RTJ4BfWvdEudrNUR3NLvBVq2GEfql",
+      "published": "2026-12-14T16:23:04",
+      "description": "Chesnee and its community leaders are focused on planning for the future while protecting the qualities that make it feel like home, honing in on upgrades to streets, parks, and other public spaces. \u201cOur goal is to have a city that is clean, safe, walkable, welcoming, and a place where people are proud to live, work, and visit.\u201d https://chambervu.com/theonefall26/#p=40",
+      "source": "OneSpartanburg, Inc. (Facebook)"
+    },
+    {
+      "title": "\u2728Join us for lunch today",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237506703527455/",
+      "published": "2026-12-14T16:08:21",
+      "description": "\u2728Join us for lunch today and try our NEW Open Face Turkey Melt! \ud83e\udd83\ud83e\udd17\ud83e\udd24 #lunch #landrumsc #thehareandhound #turkey #turkeymelt",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Saturday morning my wife and",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237385860206206/",
+      "published": "2026-12-14T14:31:16",
+      "description": "Saturday morning my wife and I stopped by a \u201cfamily \u201c restaurant on Hwy 101. I asked the waitress what was popular for breakfast and she recommended French toast. I asked, \u201c what comes with it?\u201d , and she said, \u201c French toast \u201c. We both ordered it thinking $7.30 for French toast that comes recommended will probably be pretty good. Well, the photo provided accurately represents what we received. Two pieces of dry toast that required further investigation to determine it was in fact \u201c French toast",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "The power of showing up: Tips for Noobs with John Sterling",
+      "link": "https://upstatebusinessjournal.com/insight-columns/the-power-of-showing-up-tips-for-noobs-with-john-sterling/",
+      "published": "2026-12-14T14:08:43",
+      "description": "Let your AI tools handle the parts they're good at so your people have time to travel The post The power of showing up: Tips for Noobs with John Sterling appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "City Council will meet today at 5:30 PM at the **Spartanburg School District 7 Office, 610 Dupre Dr.** As a reminder, th...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02z9kwWEXH6dbXZY7CSVDM5o12FDmnGP5K52QbozQM32bphyXRkXV13K14kut79h1Cl",
+      "published": "2026-12-14T14:00:07",
+      "description": "City Council will meet today at 5:30 PM at the **Spartanburg School District 7 Office, 610 Dupre Dr.** As a reminder, those wishing to speak during the public comment portion of any Spartanburg City Council meeting must complete and submit the following form located on the city website in advance, no later than 12 p.m. (noon) on the date of the meeting in question: https://www.cityofspartanburg.org/\u2026/City-Council-Citizen-Ap\u2026. Those who are unable to fill out the form may contact the City Clerk a",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Good Morning ERNIE's Original Fish-n-Chips",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237320650212727/",
+      "published": "2026-12-14T13:29:27",
+      "description": "Good Morning \n\nERNIE's Original Fish-n-Chips \n\nFamily and Friends\n\n*******************************\nERNIE's would like to announce our setup plans for this week.\n\n*******************************\nWe will be at our NEW LOCATION: 445 S.BLACKSTOCK RD.\n\nDirectly  across from the BEST WESTERN INN HOTEL  LOCATED on South Black Stock Road Spartanburg\n\n*******************************\n\n(Wednesday - Dec 16,  2026)\n\nTime: 2:00-6:00 PM \n\n*******************************\n(Thursday - Dec 17,  2026)\n\n2:00 -6:00pm",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Just an honest question. Who",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237313586880100/",
+      "published": "2026-12-14T13:21:24",
+      "description": "Just an honest question. Who likes grilled cheeses?! \n\n** \ud83e\uddc0 THE MELTDOWN \ud83e\uddc0  will be the grilled cheese epicenter so I want to know what we are up against \ud83d\ude02",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Lunch Specials and Homemade Soups",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2237295786881880/",
+      "published": "2026-12-14T13:02:30",
+      "description": "Lunch Specials and Homemade Soups for the Week\u203c\ufe0f \ud83d\ude0b",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "The Perfect Holiday Gift: Nationwide",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236238673654258/",
+      "published": "2026-12-14T13:02:00",
+      "description": "The Perfect Holiday Gift: Nationwide Delivery is here, and Christmas is less than two weeks away.\n\nOur famous Texas-style slow-smoked brisket, Carolina pork butt, St. Louis ribs, turkey breast and sausage are cooked over hickory and probed by hand. Add any of our seven house-made sauces and our own pork and brisket rubs, and we ship it all frozen to your door anywhere in the lower 48, Hawaii, Alaska, Canada, and the UK.\n\nShipping it as a gift? Send it straight to them and add a gift message at c",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "\ud83c\udf2e\u2764\ufe0f YOUR MR. JALAPE\u00d1O FAVORITES,",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236459666965492/",
+      "published": "2026-12-14T13:01:38",
+      "description": "\ud83c\udf2e\u2764\ufe0f YOUR MR. JALAPE\u00d1O FAVORITES, YOUR WAY! \ud83c\udf36\ufe0f\n\n\ud83c\udf7d\ufe0f Join us for DINE-IN and enjoy your favorites with us!\n\n\ud83d\udef5 Prefer staying home? Find us on DOORDASH and get your cravings delivered!\n\nTwo ways to enjoy the flavor. One place you love! \u2764\ufe0f\n\n\ud83d\udccd Easley & Woodruff, SC\n\n#MrJalapeno #DineInOrDoorDash #MexicanFood #EasleySC #WoodruffSC",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Have a hankering for a",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236917566919702/",
+      "published": "2026-12-14T13:01:16",
+      "description": "Have a hankering for a specialty dog and delicious pierogi? Find Polkadog & Pierogi here this week!",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "On the Move: James Robbins",
+      "link": "https://upstatebusinessjournal.com/on-the-move/james-robbins/",
+      "published": "2026-12-14T12:00:32",
+      "description": "James Robbins was appointed to Artisphere\u2019s board of directors. The post On the Move: James Robbins appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "\ud83d\udd25\ud83d\udd2a Attention to every detail\ud83d\ude0f\ud83d\udd2a\ud83d\udd25",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236876670257125/",
+      "published": "2026-12-14T02:48:33",
+      "description": "\ud83d\udd25\ud83d\udd2a Attention to every detail\ud83d\ude0f\ud83d\udd2a\ud83d\udd25",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "\ud83d\udc4d FOLLOW EL CHINGON \ud83d\udd25",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236853313592794/",
+      "published": "2026-12-14T02:14:17",
+      "description": "\ud83d\udc4d FOLLOW EL CHINGON\n\ud83d\udd25 No te pierdas nuestros especiales!\n\n\ud83d\udc4d SIGUE A EL CHINGON\n\ud83d\udd25 Pa' que no te pierdas ni un especial!\n\n\ud83d\udccd 242 Battleground Rd, Cowpens SC\n\ud83d\udcde (864) 406-0023\n\n#ElChingon #ElChingonCowpens #CowpensSC #FollowUs",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "\ud83d\udd25 TOMORROW IS BURGER MONDAY",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236803763597749/",
+      "published": "2026-12-14T01:03:51",
+      "description": "\ud83d\udd25 TOMORROW IS BURGER MONDAY AT EL CHINGON \ud83d\udd25\n\ud83c\udf54 COME SEE US TOMORROW! \ud83c\udf54\n\nRED RAIDER SPECIAL\nBurger + Fries + Drink\nONLY $8! \ud83d\ude31\ud83d\udca5\n\nPLEASE SHARE, SHARE, SHARE! \ud83d\ude4f\nHelp us spread the word all over Cowpens!\n\nSharing this post helps us out so much. And if you come tomorrow, even better!\n\nTomorrow Monday, don't cook, come eat good and cheap with us!\n\n\ud83d\udccd EL CHINGON\n242 Battleground Rd, Cowpens SC 29330\n\ud83d\udcde (864) 406-0023\n\n\ud83d\udc47 SHARE AND TAG YOUR BURGER BUDDY! \ud83d\udc47\n\n#ElChingon #BurgerMonday #CowpensSC #RedRaider #Onl",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Greenville Chamber outlines advocacy agenda for 2027",
+      "link": "https://upstatebusinessjournal.com/economic-development/greenville-chamber-outlines-advocacy-agenda-for-2027/",
+      "published": "2026-12-14T00:08:45",
+      "description": "The breakfast included brief remarks from U.S. Sen.-elect Annie Andrews. The post Greenville Chamber outlines advocacy agenda for 2027 appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "Wagyu burger and gluten-free stroganoff",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236682183609907/",
+      "published": "2026-12-13T21:53:58",
+      "description": "Wagyu burger and gluten-free stroganoff at Dagwood Social",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Hey yall! It\u2019s that time",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236651063613019/",
+      "published": "2026-12-13T21:06:37",
+      "description": "Hey yall! It\u2019s that time of year again! \ud83c\udf84\u2764\ufe0f\n\nI\u2019ve been busy in the kitchen getting The Rooted Bakery\u2019s Christmas Collection ready, and I\u2019m excited to finally share this year\u2019s menu!\n\nWe\u2019ve got some Christmas favorites, a few sweet treats, and plenty of homemade goodness to make the holidays a little sweeter.\n\nIf you\u2019re looking for something to add to your Christmas table, make Christmas morning a little easier, or just satisfy that holiday sweet tooth, take a peek at this year\u2019s menu!\n\nAs always",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Chilangos City Birria in Inman",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236642500280542/",
+      "published": "2026-12-13T20:53:20",
+      "description": "Chilangos City Birria in Inman",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Does Uncle Poon\u2019s have done",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236573900287402/",
+      "published": "2026-12-13T19:11:53",
+      "description": "Does Uncle Poon\u2019s have done in seating?",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Mama Juana's Restaurant . This",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236518993626226/",
+      "published": "2026-12-13T18:09:41",
+      "description": "Mama Juana's Restaurant .\n\nThis Sunday, enjoy going out for a delicious meal with your family.\n\nTry our delicious coconut lemonade \n\n\ud83d\udccd1600 John B White Sr Blvd 1008.\n@destacar \nMamaJuanalf",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Sunday, December 13th \ud83d\ude01 McCoy's",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236459670298825/",
+      "published": "2026-12-13T16:57:42",
+      "description": "Sunday,  December 13th \ud83d\ude01 \n\nMcCoy's BBQ SC \ud83d\udd25\n\n125 Spartanburg Hwy Lyman SC 29365\n\nWe are OPEN until 4pm \u203c\ufe0f",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "SANDY'S CHEW CHEW'S SUNDAY MENU",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236408983637227/",
+      "published": "2026-12-13T16:01:11",
+      "description": "SANDY'S CHEW CHEW'S SUNDAY MENU CALL IN WELCOME 864-425-1324 DOWNTOWN gaffney e birnie st 11-5 TODAY",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Any restaurants selling pazole today??",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236397503638375/",
+      "published": "2026-12-13T15:48:39",
+      "description": "Any restaurants selling pazole today??",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "Stop in and grab \u201cIt\u2019s",
+      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2236320756979383/",
+      "published": "2026-12-13T14:27:26",
+      "description": "Stop in and grab \u201cIt\u2019s a Minter-Ful-Life\u201d",
+      "source": "Spartanburg Eats (Facebook)"
+    },
+    {
+      "title": "On the Move: Ava Randall",
+      "link": "https://upstatebusinessjournal.com/on-the-move/ava-randall/",
+      "published": "2026-12-11T22:00:05",
+      "description": "Ava Randall joined Coldwell Banker Caine as a real estate agent in its Greenville office. The post On the Move: Ava Randall appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "City Council will meet Monday, December 14th at 5:30 PM at the **Spartanburg School District 7 Office, 610 Dupre Dr.** A...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02wTNHb5BcK87ga6mweavVzax8SKn8hJWd5YJoNrGbyjMhDJeyhoBhpruJxCTCXx1Vl",
+      "published": "2026-12-11T18:10:40",
+      "description": "City Council will meet Monday, December 14th at 5:30 PM at the **Spartanburg School District 7 Office, 610 Dupre Dr.** As a reminder, those wishing to speak during the public comment portion of any Spartanburg City Council meeting must complete and submit the following form located on the city website in advance, no later than 12 p.m. (noon) on the date of the meeting in question: https://www.cityofspartanburg.org/\u2026/City-Council-Citizen-Ap\u2026. Those who are unable to fill out the form may contact ",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Walking in a Winter Wonderland, SW+ style! \ud83e\udea9 Last Friday, we brought everyone together in Greenville for our annual hol...",
+      "link": "https://www.instagram.com/p/Dg0Nzo6Qo0_",
+      "published": "2026-12-11T17:00:28",
+      "description": "Walking in a Winter Wonderland, SW+ style! \ud83e\udea9\n \nLast Friday, we brought everyone together in Greenville for our annual holiday party, complete with disco balls, live music, and a packed dance floor. We had an absolute blast celebrating another great year together!\n\n@the405venue \n@chrisandcami \n@nattyherbfit \n\n#SWpeople #holidayparty #winterwonderland",
+      "source": "SeamonWhiteside (Instagram)"
+    },
+    {
+      "title": "Last night, we gathered with the businesses who will represent the first cohort of The Marketplace, Power Up Spartanburg...",
+      "link": "https://m.facebook.com/permalink.php?id=61551487882735&story_fbid=pfbid02MQdXiS4oY46j21UX5YbWPLG33BZKs8sJTuWmafYNfqRgaBNjLZYeiZsHqrSB3Mo8l",
+      "published": "2026-12-11T16:43:11",
+      "description": "Last night, we gathered with the businesses who will represent the first cohort of The Marketplace, Power Up Spartanburg\u2019s small business incubator coming next year to a development near the Mary Black Rail Trail. The incubator is designed to be a launchpad, helping these entrepreneurs grow a customer base in our community and positioning them for a future, permanent location in Spartanburg County. The participating businesses are: Kirk's Kitchen, focused on American and Southern food Yak N Yeti",
+      "source": "OneSpartanburg, Inc. (Facebook)"
+    },
+    {
+      "title": "Planning to head downtown to do some holiday shopping or complete your Gingerbread Scavenger Hunt bingo card? Hop on our...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid038AmokFdEjjofNZKcbhtz7ubkkJxR8TWdqoWhFHA5Bh87G6GAofhM4dkHBfeyvdpZl",
+      "published": "2026-12-11T15:28:26",
+      "description": "Planning to head downtown to do some holiday shopping or complete your Gingerbread Scavenger Hunt bingo card? Hop on our shuttle and we'll quickly transport you to your destination. \ud83d\udcc6 Service Days & Hours: Monday through Saturday: 11 AM-3 PM and 5:30-9:30 PM Sunday: 11 AM-3 PM \ud83d\ude97 How to Access Shuttle: The shuttle makes a regular route through downtown. Simply hop on when you see it, and it will take you to your downtown destination, whether you're heading to Morgan Square, East Main shopping, We",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Pizza restaurant closing in Greenville\u2019s The Commons",
+      "link": "https://upstatebusinessjournal.com/eat-drink/leos-pizza-announces-closing-greenville-commons-unity-park/",
+      "published": "2026-12-11T13:02:55",
+      "description": "Leo's Pizza opened in March 2025 and served a variety of artisanal pizzas. The post Pizza restaurant closing in Greenville\u2019s The Commons appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "Another Holiday Sip & Shop is happening TONIGHT in Downtown Spartanburg from 5\u20137 PM! Grab a friend, stroll through your...",
+      "link": "https://www.facebook.com/reel/1656677212430366/",
+      "published": "2026-12-10T21:31:46",
+      "description": "Another Holiday Sip & Shop is happening TONIGHT in Downtown Spartanburg from 5\u20137 PM! Grab a friend, stroll through your favorite downtown shops, discover somewhere new, and finish up your holiday shopping while supporting local businesses! We\u2019ll see you downtown \u2728\ud83c\udf81 #experiencespartanburg #spartanburgsc #downtownspartanburg",
+      "source": "Downtown Spartanburg SC (Facebook)"
+    },
+    {
+      "title": "Traveling Chic Boutique closing downtown Greenville location",
+      "link": "https://upstatebusinessjournal.com/retail-hospitality/traveling-chic-boutique-closing-downtown-greenville/",
+      "published": "2026-12-10T21:10:50",
+      "description": "The 112 N. Main St. location opened 14 years ago. The post Traveling Chic Boutique closing downtown Greenville location appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "On the Move: Leslie Pippin",
+      "link": "https://upstatebusinessjournal.com/on-the-move/leslie-pippin/",
+      "published": "2026-12-10T19:00:37",
+      "description": "Leslie Pippin joined United Community as head of trade services. The post On the Move: Leslie Pippin appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "Don't forget Santa on the Square is happening TONIGHT from 5 PM-7 PM!  Bring out your family for a FREE photo with Santa...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02gAh1ANrK3Ei6wj9U3T3moZfMpjs6ofN1zXxHrZU1yg9e2wbqsQAxK4VMXfAg5oRol",
+      "published": "2026-12-10T18:00:04",
+      "description": "Don't forget Santa on the Square is happening TONIGHT from 5 PM-7 PM! Bring out your family for a FREE photo with Santa, enjoy activities and seasonal beverages on Morgan Square, check out our festive lights, and enjoy some holiday fun in Downtown Spartanburg! \ud83c\udf85\ud83c\udffc",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "The Motley Fool: Seeking mutual funds",
+      "link": "https://upstatebusinessjournal.com/business-news/the-motley-fool-seeking-mutual-funds/",
+      "published": "2026-12-10T16:38:10",
+      "description": "While it can be convenient to buy into a mutual fund via your brokerage, you can probably also buy shares directly from the fund's parent company The post The Motley Fool: Seeking mutual funds appeared first on UPSTATE BUSINESS JOURNAL .",
+      "source": "Upstate Business Journal"
+    },
+    {
+      "title": "FILOT agreements are necessary for S.C. to compete for industrial projects and large businesses that lessen the tax burd...",
+      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid0qAAn66yDbbQJhgJfK8bFiDbyvt1bYsHyRueKrbmXKBRdEPYPWfvak84Zut2Vso7Cl",
+      "published": "2026-12-10T15:57:10",
+      "description": "FILOT agreements are necessary for S.C. to compete for industrial projects and large businesses that lessen the tax burden on individuals. And contrary to some sentiment, they are not given to every project and don\u2019t involve a government entity cutting a check to a business. \u201cBasically, some negotiated-down percentage of something is more advantageous for our community\u2019s economic well-being than 100 percent of nothing.\u201d https://chambervu.com/theonefall26/#p=10",
+      "source": "OneSpartanburg, Inc. (Facebook)"
+    },
+    {
+      "title": "Sip & Shop is back this evening from 5 PM-7 PM! \ud83c\udf81 Retailers & boutiques will be open extended hours so you can shop whi...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02Y4ee8rqDVnvviN3SKbQCDbKWsFtTmteRo1c1UZzw1Vsa8s5jVN6GTLAzynGRRGvYl",
+      "published": "2026-12-10T15:00:06",
+      "description": "Sip & Shop is back this evening from 5 PM-7 PM! \ud83c\udf81 Retailers & boutiques will be open extended hours so you can shop while you sip on beverages, enjoy tasty treats, and indulge in local entertainment! Participating shops are spaced throughout the downtown footprint, including Cara Bella Boutique, Market on Main, The Spice & Tea Exchange Spartanburg, Kava Culture Kava Bar, Hub City Bookshop, Little River Coffee Bar, Spartan Games, The Lemon Peel, Armoire, Bond Street Wines - Spartanburg, Paisley P",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Powering up playtime! \ud83c\udf44 For the fourth year in a row, SW+ joined Terracon and Evans General Contractors for Habitat for...",
+      "link": "https://www.instagram.com/p/DgvmhINsWxV",
+      "published": "2026-12-09T22:00:11",
+      "description": "Powering up playtime! \ud83c\udf44\n \nFor the fourth year in a row, SW+ joined Terracon and Evans General Contractors for Habitat for Humanity\u2019s annual Playhouse Project. Together, we brought a Super Mario-themed playhouse to life, complete with a cozy reading nook, mushroom accents, and all the classic Mario characters. We hope this playhouse brings lots of smiles and happy memories to a very special family!\n\n@terraconlife \n@_evansgc \n@dorchesterh4h \n@habitatberkeleycounty \n\n#greensquare #SWpeople #Habitat",
+      "source": "SeamonWhiteside (Instagram)"
+    },
+    {
+      "title": "The Sounds of Diversity Choir & Orchestra are BACK for the 2027 Dr. Martin Luther King Jr. Unity Celebration! We have pa...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0yZ2adbaWGbYovm697g9scxToz3uFHz1ZvSBELZAGLXRPUWyFGqdCr1dDdchNJ7kZl",
+      "published": "2026-12-09T19:00:03",
+      "description": "The Sounds of Diversity Choir & Orchestra are BACK for the 2027 Dr. Martin Luther King Jr. Unity Celebration! We have partnered with Spartanburg Philharmonic to revive the Sounds of Diversity Choir & Orchestra, one of our most popular Unity Week features. This ensemble has long represented the power of music to unite people across cultures, generations, and communities. Join us in making music together. Find out more and sign up to participate at https://www.spartanburgphilharmonic.org/soundsofd",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Our friends at A Place to Call Home need volunteers to help finish the BridgeWay Village move! Residents are home in the...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0femUJqK8Fz9g58QAWwFEUytdyQEYTT1YCFtrAiGwArnDsTX4jS6SWhyXRyGAbrjMl",
+      "published": "2026-12-09T14:03:07",
+      "description": "Our friends at A Place to Call Home need volunteers to help finish the BridgeWay Village move! Residents are home in their new tiny houses, and the temporary apartments where they stayed need to be cleared out. Wednesday, Dec. 16 Shift 1: Noon\u20132 pm (taking apart beds, loading the trailer) Shift 2: 2\u20134 pm (cleaning) Bring a friend, your team, or your small group. Sign up at: https://pointapp.org/orgs/11806",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Our friends at A Place to Call Home are seeking volunteers to help finish the process of moving families into BridgeWay...",
+      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid02WG2VQho87sonXyZ5oqY6tBvvqHrUBrqd19DNhVyLi3WmEFjnEy9MxYELo7HQWmyyl",
+      "published": "2026-12-09T11:57:00",
+      "description": "Our friends at A Place to Call Home are seeking volunteers to help finish the process of moving families into BridgeWay Village. Residents in their new tiny houses, but the temporary apartments where they stayed need to be cleared. APTCH is asking for volunteers to come in two shifts on Wednesday, Dec. 16 with one shift (12-2 PM) lifting and loading a trailer and the second (2-4 PM) cleaning. If you, your business, or a colleague are interested, more info and a sign-up form can be found at https",
+      "source": "OneSpartanburg, Inc. (Facebook)"
+    },
+    {
+      "title": "@cityofspartanburg\u2019s 2026 Dickens of a Christmas was exactly one week ago and we still can\u2019t stop thinking about all the...",
+      "link": "https://www.facebook.com/reel/1710161894019533/",
+      "published": "2026-12-08T16:38:17",
+      "description": "@cityofspartanburg\u2019s 2026 Dickens of a Christmas was exactly one week ago and we still can\u2019t stop thinking about all the holiday magic it brought to Downtown Spartanburg \u2728\ud83c\udf84 If you attended, let us know your favorite part in the comments below! If you missed it, tag the person you want to go with next year \ud83d\udc40 #experiencespartanburg #downtownspartanburg #spartanburgsc #downtownspartanburgsc",
+      "source": "Downtown Spartanburg SC (Facebook)"
+    },
+    {
+      "title": "Sip & Shop is back this Thursday, December 10th with stores in Downtown Spartanburg open from 5 PM until 7 PM to give yo...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0bU6rr31hk3xFn1TGrabSauLxM1YRxcD5QAm1wvN3KtHq7PUYSfUxqcRTXS8ZXmHDl",
+      "published": "2026-12-08T15:51:01",
+      "description": "Sip & Shop is back this Thursday, December 10th with stores in Downtown Spartanburg open from 5 PM until 7 PM to give you the chance to enjoy some tasty beverages and shop for everyone on your list! With our holiday lights & live music on E Main and Wall Street, it's a great chance to shop local and get into the holiday spirit. The first Sip and Shop of 2026 brought an evening of local shopping, fun drinks, festive music, and plenty of holiday magic under the downtown lights! \u2744\ufe0f\ud83e\udd42 If you missed t",
+      "source": "City of Spartanburg (Facebook)"
+    },
+    {
+      "title": "Morgan Square Redesign",
+      "link": "https://forum.urbanplanet.org/topic/119681-morgan-square-redesign/?do=findComment&comment=2002421",
+      "published": "2026-12-08T15:50:44",
+      "description": "I think this is an ok design. I never cared for the ultra modern design of the old one so I'm glad there is some sanity in the universe. I agree with the \"GDJ aesthetic\" comments though. I don't think this one will age particularly well, but think this design has pros and and cons. Any design that doesn't remove Dunbar St is a missed opportunity to substantially enlarge the pedestrian area. I don't care for the Main St intersection with Magnolia - would rather seen Main go through. The lower end",
+      "source": "Urban Planet Spartanburg"
+    },
+    {
+      "title": "MYTH: Industrial projects cause the tax burden for individuals to go up. FACT: Under S.C.\u2019s tax code, industrial taxpaye...",
+      "link": "https://www.facebook.com/reel/1325610613044271/",
+      "published": "2026-12-08T15:02:35",
+      "description": "MYTH: Industrial projects cause the tax burden for individuals to go up. FACT: Under S.C.\u2019s tax code, industrial taxpayers are necessary to keep the property tax burden on residents low on residents.",
+      "source": "OneSpartanburg, Inc. (Facebook)"
+    },
+    {
+      "title": "The Spartanburg Jaycees Christmas Parade is tonight and you're invited to walk in the parade with Mayor Jerome Rice for...",
+      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02tvG3D8znSbFk1ybb8oLBx9e356HpU6TcyaJjf1X9izKJVBMVa2T8sMmGo1nN9GkKl",
+      "published": "2026-12-08T15:00:06",
+      "description": "The Spartanburg Jaycees Christmas Parade is tonight and you're invited to walk in the parade with Mayor Jerome Rice for this special holiday edition of Miles with the Mayor! Interested participants will meet on Henry St. by Sugar & Spice at 5:45 PM to walk in the parade through the streets of Downtown Spartanburg!",
+      "source": "City of Spartanburg (Facebook)"
     },
     {
       "title": "Greater Spartanburg Projects & Developments",
@@ -32,193 +599,11 @@
       "source": "Urban Planet Spartanburg"
     },
     {
-      "title": "Ware Shoals band to march in Pearl Harbor Memorial Parade",
-      "link": "https://www.wspa.com/news/local-news/ware-shoals-band-pearl-harbor-2026/",
-      "published": "2026-12-07T22:12:14",
-      "description": "The Ware Shoals High School band is in Hawaii to take part in activities to remember the attack on Pearl Harbor.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "The New York Times plans to buy film review site Letterboxd for $330 million",
-      "link": "https://www.wspa.com/news/national/ap-the-new-york-times-plans-to-buy-film-review-site-letterboxd-for-330-million/",
-      "published": "2026-12-07T21:53:37",
-      "description": "Online film diary and review platform Letterboxd will soon find itself under a new roof: The New York Times. The New York Times Company announced Monday that it agreed to buy Letterboxd for $330 million, in an all-cash transaction with the platform's co-founders and current holding company Tiny Ltd. The deal is set to close [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Expect chilly Tuesday temperatures",
-      "link": "https://www.wspa.com/news/chilly-tuesday-temps/",
-      "published": "2026-12-07T21:52:37",
-      "description": "Mild weather with highs running in the 60s and 70s start the week.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "SC teen accused of throwing hot cooking oil on mother, man as they lay in bed",
-      "link": "https://www.wspa.com/news/crime/marion-woman-hot-oil-assault-sc-kyra-reaves/",
-      "published": "2026-12-07T21:48:51",
-      "description": "A Marion woman is accused of throwing hot cooking oil on her mother and a man as they lay in bed last month in Mullins, leaving both with severe burns, according to a Mullins Police Department incident report.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Magic: The Gathering fan sets Guinness World Record after collecting more than 159,000 copies of same card",
-      "link": "https://www.wspa.com/news/magic-the-gathering-fan-sets-guinness-world-record-after-collecting-more-than-159000-copies-of-same-card/",
-      "published": "2026-12-07T21:31:07",
-      "description": "For 30 years, Dan Barnard has collected copies of \"Stone Rain,\" one of the franchise\u2019s most common and relatively inexpensive cards.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Greenwood County man sentenced for estranged girlfriend's 2023 murder",
-      "link": "https://www.wspa.com/news/local-news/joshua-nix-sentenced-life-prison-greenwood-2023-crystal-rainey/",
-      "published": "2026-12-07T20:59:42",
-      "description": "A Greenwood County man was sentenced to life in prison without the possibility of parole for shooting and killing a woman, according to the 8th Circuit Solicitor's Office.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Pet of the Week: Snowflake",
-      "link": "https://www.wspa.com/news/local-news/pet-of-the-week-snowflake/",
-      "published": "2026-12-07T20:49:12",
-      "description": "This week's Pet of the Week is a dog named Snowflake.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "South Carolina senators seek ban on electric shock gloves for law enforcement",
-      "link": "https://www.wspa.com/news/sc-senators-propose-electroshock-gloves-ban/",
-      "published": "2026-12-07T20:48:30",
-      "description": "The bill does not include a ban on conventional handheld tasers or stun guns.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "North Carolina, Georgia among states with top OnlyFans spending",
-      "link": "https://www.wspa.com/news/state-news/states-with-the-top-onlyfans-spending/",
-      "published": "2026-12-07T20:31:06",
-      "description": "Over the last three years, U.S. fans have spent $13.848 billion on the platform, according to the report.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Ji-Roz Greek restaurant to close in downtown Greenville after 10 years",
-      "link": "https://upstatebusinessjournal.com/eat-drink/ji-roz-greek-restaurant-to-close-in-downtown-greenville-after-10-years/",
-      "published": "2026-12-07T20:30:56",
-      "description": "It will host its final dinner service on Dec. 12. The post Ji-Roz Greek restaurant to close in downtown Greenville after 10 years appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "Has anybody tried Keke\u2019s Breakfast",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2230004434277682/",
-      "published": "2026-12-07T20:14:03",
-      "description": "Has anybody tried Keke\u2019s Breakfast Cafe in Hillcrest?",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Ford recalling 56K vehicles over engine-related safety issue",
-      "link": "https://www.wspa.com/news/ford-recalling-56k-vehicles-over-engine-related-safety-issue/",
-      "published": "2026-12-07T20:13:21",
-      "description": "This comes as Ford is also recalling around 700,000 SUVs over a carbon monoxide leak risk that may be connected to two deaths.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
-      "link": "https://www.wspa.com/news/top-stories/watchdog-cries-foul-over-trump-plan-to-use-tiktok-settlement-for-dc-projects/",
-      "published": "2026-12-07T19:56:40",
-      "description": "An environmental watchdog group is hitting back on the Trump administration\u2019s plan to use the $300 million from the TikTok settlement to fund the planned triumphal arch and other construction projects around Washington, D.C. Public Employees for Environmental Responsibility (PEER) argues that the money from the settlement is federally required to go to the Treasury [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "SC\u2019s first Super G Mart opens in Greenville",
-      "link": "https://upstatebusinessjournal.com/retail-hospitality/scs-first-super-g-mart-opens-in-greenville/",
-      "published": "2026-12-07T19:44:33",
-      "description": "The store features foods and dishes for around the world. The post SC\u2019s first Super G Mart opens in Greenville appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "\u2728Patty Otto put her own",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229984214279704/",
-      "published": "2026-12-07T19:44:11",
-      "description": "\u2728Patty Otto put her own spin on the \u201cElf on a Shelf\u201d tradition\u2026 we give you \u201cWaiter on a Table!\u201d \ud83e\udd23 \ud83e\udddd\ud83c\udffb\u200d\u2640\ufe0f\ud83c\udf84Nancy McKaig has been acting up this holiday season\u2026 she was supposed to take this popcorn to her kids at table #2 on the patio. She decided to have a snack instead! \ud83e\udd2d\ud83c\udf7f #elfonashelf #elf #restaurantlife #christmas #popcorn \nThe Hare and Hound Catering image creation by Brooke Graydon",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "North Carolina ranks 3rd in the nation for Affordable Care Act subsidy repayments, study finds",
-      "link": "https://www.wspa.com/news/state-news/north-carolina-ranks-3rd-in-the-nation-for-affordable-care-act-subsidy-repayments-study-finds/",
-      "published": "2026-12-07T19:40:04",
-      "description": "A new analysis shows North Carolina ranks third in the nation for Affordable Care Act subsidy repayment rates, leaving thousands of residents facing unexpected tax bills each year.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "This Friday is the night!",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229971714280954/",
-      "published": "2026-12-07T19:30:25",
-      "description": "This Friday is the night! Come and enjoy a wonderful Christmas handbell concert and a spaghetti dinner (includes spaghetti,  salad, bread, dessert and beverage. A wonderful time for all ages!",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Packaging manufacturer lands in Anderson, creating over 100 jobs",
-      "link": "https://www.wspa.com/news/packaging-manufacturer-lands-in-anderson-creating-over-100-jobs/",
-      "published": "2026-12-07T19:22:45",
-      "description": "ANDERSON COUNTY, S.C. (WSPA) \u2014 ArtiFlex Packaging, a flexible packaging manufacturer, announced Monday that it is establishing operations in Anderson County as part of an investment exceeding $50 million that is expected to create more than 100 jobs. The company will locate its new operations at 448 Masters Boulevard in Anderson, where it is developing [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "\ud83c\udf72 Homemade soups are ON",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229960237615435/",
-      "published": "2026-12-07T19:14:31",
-      "description": "\ud83c\udf72 Homemade soups are ON at the Kempson Rexall Soda Fountain for fall and winter! \ud83e\udd63\n\nAnd what goes better with a hot bowl of homemade soup than a warm, melty grilled cheese? \ud83e\uddc0\ud83e\udd6a\n\nWe are currently serving up our Homemade Vegetable! Come grab a combo today! \ud83d\ude0b\ud83d\udc99\ud83e\udde1\n#inmansc #kempsonrexall #sodafountain #freshandfountainmade #spartanburgsc",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Metal screws allegedly found in candy given to parade-watchers in North Carolina, sheriff says",
-      "link": "https://www.wspa.com/news/state-news/metal-screws-allegedly-found-in-candy-given-to-parade-watchers-in-north-carolina-sheriff-says/",
-      "published": "2026-12-07T19:04:15",
-      "description": "The sheriff of a North Carolina county is urging residents to check their Christmas candy for metal after receiving a report that screws had been inserted into treats that were given away at a local parade.",
-      "source": "WSPA 7News"
-    },
-    {
       "title": "We celebrated Arbor Day on Friday, marking over 100 trees already planted in neighborhoods and public spaces, and more t...",
       "link": "https://www.facebook.com/reel/29430166176651396/",
       "published": "2026-12-07T19:01:09",
       "description": "We celebrated Arbor Day on Friday, marking over 100 trees already planted in neighborhoods and public spaces, and more to come as we work towards restoring lost tree canopy with partners at PAL: Play Advocate Live Well and The South Carolina Forestry Commission. Thanks to all who celebrated with us! \ud83c\udf33",
       "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "Looking for someone to help",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229947547616704/",
-      "published": "2026-12-07T18:59:49",
-      "description": "Looking for someone to help with some cookies for December 27th- would just need a dozen. Please message me pricing if you\u2019re available/interested. If you have reviews to check out that\u2019s helpful as well- thank you \ud83c\udf84(photo from Pinterest for inspiration)",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Plan for traffic delays on I-26 connector starting Tuesday",
-      "link": "https://www.wspa.com/news/local-news/plan-for-traffic-delays-on-i-26-connector-starting-tuesday/",
-      "published": "2026-12-07T18:44:34",
-      "description": "Drivers traveling on Interstate 26 in Asheville should expect traffic delays Tuesday and Wednesday (Dec. 8-9), as crews conduct slow rolls for construction on the I-26 Connector project.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Canned vegetables recalled nationwide over potentially 'life-threatening' allergy risk",
-      "link": "https://www.wspa.com/news/recalls/canned-vegetables-recalled-nationwide-over-potentially-life-threatening-allergy-risk/",
-      "published": "2026-12-07T18:08:20",
-      "description": "Consumers with wheat allergies or sensitivities should discard the product.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Anderson Co. deputies search for missing man",
-      "link": "https://www.wspa.com/news/top-stories/anderson-co-deputies-search-for-missing-man/",
-      "published": "2026-12-07T17:40:07",
-      "description": "ANDERSON COUNTY, S.C. (WSPA) - The Anderson County Sheriff's Office is asking for the public's help locating a missing 32-year-old man. Deputies said Tyler James Dickerson was last seen leaving a residence on Sugar Pine Drive in Anderson sometime after 9 p.m. on December 4. Investigators said Dickerson was not wearing a shirt when he [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Smithsonian secretary says he 'slow-walked' all Trump White House demands",
-      "link": "https://www.wspa.com/news/smithsonian-secretary-says-he-slow-walked-all-trump-white-house-demands/",
-      "published": "2026-12-07T17:10:39",
-      "description": "The secretary mentioned, as an example, Trump's request to construct a \"Colossus statue\" of former President George Washington to replace the Smithsonian National Museum of American History's \"Infinity\" sculpture outside the building.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Duolingo sued by its own investors over AI",
-      "link": "https://www.wspa.com/news/national/nexstar-media-wire/duolingo-sued-by-its-own-investors-over-ai/",
-      "published": "2026-12-07T17:00:37",
-      "description": "Investors filed a class-action lawsuit against Duolingo, claiming AI features and increased ads hurt app quality and tanked its stock.",
-      "source": "WSPA 7News"
     },
     {
       "title": "Congratulations to our own Office Manager Nichole Sylvester on finishing what she started thanks to Re: Degree Spartanbu...",
@@ -228,81 +613,11 @@
       "source": "OneSpartanburg, Inc. (Facebook)"
     },
     {
-      "title": "Does anybody know why Mayo",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229824530962339/",
-      "published": "2026-12-07T16:42:41",
-      "description": "Does anybody know why Mayo Drive-In closed?",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "DPH urges South Carolinians to get flu shot",
-      "link": "https://www.wspa.com/news/dph-urges-south-carolinians-to-get-flu-shot/",
-      "published": "2026-12-07T16:21:59",
-      "description": "COLUMBIA, S.C. (WSPA) - During National Influenza Vaccination Week, December 7-11, the South Carolina Department of Public Health is encouraging residents to get their flu shot. Health officials say the flu vaccine remains the best protection against seasonal influenza and can help reduce the risk of severe illness and complications. While no vaccine is 100% [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Pentagon retiring use of term 'friendly fire' after F-16 downed",
-      "link": "https://www.wspa.com/news/pentagon-retiring-use-of-term-friendly-fire-after-f-16-downed/",
-      "published": "2026-12-07T16:16:25",
-      "description": "\u2018Friendly fire\u2019 is the latest term to be targeted or banned for use within the Trump administration \u2014 along with artificial intelligence and other phrases deemed inaccurate or \u2018woke\u2019 by the administration.",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Something exciting is happening at",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229768007634658/",
-      "published": "2026-12-07T16:13:51",
-      "description": "Something exciting is happening at The Liminal Bistro !\n\nWe\u2019re kicking off Sunday Specials! \ud83c\udf89 Join us every Sunday and enjoy a selection of delicious specials, available ALL DAY!\n\n\ud83d\udcde Call today to reserve your table 864-498-1531. We can\u2019t wait to see you!\n\n#greenvillesc #spartanburgsc #homemade #eatlocal #supportlocal",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Debates over data centers continue with public hearing in Spartanburg County",
-      "link": "https://www.wspa.com/news/debates-over-data-centers-continue-with-public-hearing-in-spartanburg-county/",
-      "published": "2026-12-07T15:38:13",
-      "description": "SPARTANBURG COUNTY, S.C. (WSPA) \u2013 Three additional data centers are a step closer to becoming a reality in Spartanburg County. A Spartanburg County Council meeting slated for Monday, December 7th at 3 p.m. marks the second time in two months the county will host data center-related public hearings during special afternoon meetings.\u00a0 AIB is the [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Teens charged in Greenville County shooting",
-      "link": "https://www.wspa.com/news/local-news/teen-charged-in-greenville-county-double-homicide/",
-      "published": "2026-12-07T15:28:59",
-      "description": "A 17-year-old suspect in a shooting which killed two brothers in Greenville County has turned himself in, according to authorities.",
-      "source": "WSPA 7News"
-    },
-    {
       "title": "The Spartanburg Jaycees Christmas Parade is happening tomorrow, Tuesday, December 8th at 6:30 PM! \ud83c\udf85 Please be aware of...",
       "link": "https://m.facebook.com/downtownspartanburgsc/posts/pfbid0KitNQ6HAswcbyhwD9kABoFqfvmyNK5WgsdbkFfJxCbQHetcViRvCa3fqTJMMmyK4l",
       "published": "2026-12-07T15:26:49",
       "description": "The Spartanburg Jaycees Christmas Parade is happening tomorrow, Tuesday, December 8th at 6:30 PM! \ud83c\udf85 Please be aware of multiple downtown road closures that will begin as early as 2:00 PM for the staging area on Henry Street, with the parade route streets closing at 5:45 PM. Note there will be no street parking along E Main Street beginning tomorrow at 1 PM. The parade route streets will reopen shortly after the parade passes as a moving closure, and Daniel Morgan Ave. between Church St. and Dean",
       "source": "Downtown Spartanburg SC (Facebook)"
-    },
-    {
-      "title": "SC flags lowered to half-staff for Pearl Harbor Remembrance Day",
-      "link": "https://www.wspa.com/news/sc-flags-lowered-to-half-staff-for-pearl-harbor-remembrance-day/",
-      "published": "2026-12-07T15:12:22",
-      "description": "(WSPA) \u2014 Americans are marking the 85th anniversary of the Japanese attack on Pearl Harbor, a surprise military strike that propelled the United States into World War II. On Dec. 7, 1941, Japanese forces launched an aerial assault on the U.S. Naval Base at Pearl Harbor in Hawaii. The attack killed more than 2,400 military [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Yall come support! This is",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229704277641031/",
-      "published": "2026-12-07T14:24:50",
-      "description": "Yall come support! This is such amazing cheesecake!",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "New to the Street: JLL",
-      "link": "https://upstatebusinessjournal.com/new-to-the-street/jll-greenville/",
-      "published": "2026-12-07T14:00:17",
-      "description": "The team will initially focus on industrial agency leasing and tenant representation, partnering with JLL's other South Carolina offices. The post New to the Street: JLL appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "Boiling Springs, Sweet Emmaline Cheesecakes",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229639917647467/",
-      "published": "2026-12-07T13:25:55",
-      "description": "Boiling Springs, Sweet Emmaline Cheesecakes SC is coming back to your town!! \ud83e\udd29\ud83c\udf70",
-      "source": "Spartanburg Eats (Facebook)"
     },
     {
       "title": "The Spartanburg Jaycees Christmas Parade is happening tomorrow, Tuesday, December 8th at 6:30 PM! \ud83c\udf85 Please be aware of...",
@@ -312,90 +627,6 @@
       "source": "City of Spartanburg (Facebook)"
     },
     {
-      "title": "It's Monday, family. \ud83d\udd25 Don't",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229612144316911/",
-      "published": "2026-12-07T12:50:28",
-      "description": "It's Monday, family. \ud83d\udd25\n\nDon't stress about the news. Don't panic. Don't buy crazy.\n\nJust come, sit down, and eat good.\n\nHere you are always family, you are always welcome, and you always leave happy.\n\nWe are here for you today, with a lot of love.\n\nEl Chingon\n\ud83d\udccd 242 Battleground Rd, Cowpens, SC\n\ud83d\udcde (864) 406-0023",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Still looking for a place",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2227846834493442/",
-      "published": "2026-12-07T12:18:47",
-      "description": "Still looking for a place to host your Christmas party in Spartanburg? Private rooms start at $250!   \n\n\u2615 Book your brunch package by December 10 and we\u2019ll include a complimentary hot cocoa station!\n\n\ud83d\udccd 464 E. Main Street, Second Floor, Spartanburg, SC\n\ud83d\udcf2 Text or call Carla at 864-410-3058 with your preferred date and guest count to check availability.",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Found my earl grey cheesecake",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228657504412375/",
-      "published": "2026-12-07T12:18:22",
-      "description": "Found my earl grey cheesecake at Laynie Cakese",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "I been wanting to try",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229014677709991/",
-      "published": "2026-12-07T12:17:25",
-      "description": "I been wanting to try some Indian food, but idk what to get.i dont like curry and I want eat goat.any suggestions...",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "The Liminal Bistro is a",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229025867708872/",
-      "published": "2026-12-07T12:17:20",
-      "description": "The Liminal Bistro is a great addition to the Middle Tyger area. Located conveniently between Spartanburg and Greer at 299 Spartanburg hwy, Lyman. \n\nDon't let the strip building they are in keep you away. When you walk in you will appreciate the effort that Harry and Andrew put into this vision they had to bring a locally sourced, non fast food, nice restaurant to the area. \n\nGive them a visit and see for yourself. The food is fresh, never frozen and prepared by a chef. Everything I've ever had ",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Come dine with us! #Apollo'sHouseofPizza",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229571464320979/",
-      "published": "2026-12-07T12:17:00",
-      "description": "Come dine with us! #Apollo'sHouseofPizza",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "On the Move: Reagan Adkins",
-      "link": "https://upstatebusinessjournal.com/on-the-move/reagan-adkins/",
-      "published": "2026-12-07T12:00:00",
-      "description": "Reagan Adkins was promoted to media buyer with Infinity Marketing. The post On the Move: Reagan Adkins appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "Lots of opportunities to have",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229559960988796/",
-      "published": "2026-12-07T11:54:43",
-      "description": "Lots of opportunities to have some Chicken Willie\u2019s Food Truck this week! Please come out, support & enjoy some goood eatin\u2019 \nCan\u2019t wait to see yall! \n\n\ud83d\udccdWed- 12/09\n- 1600 John B White Sr. Blvd, \nSpartanburg, SC\n11am- 2pm\n\n\ud83d\udccdThursday- 12/10\nSpartanburg Regional\n11am- 2pm\n\n\ud83d\udccdFriday- 12/11\n- Hobby Lobby Westside, \nSpartanburg, SC\n11am- 2 or later TBD \n\n\ud83d\udccdSat- 12/12\n- Blacksburg\n \u201cChristmas on the Square\u201d \n11am- 2pm \n\ud83c\udf84\ud83c\udf85\ud83c\udffc\ud83c\udf84\ud83c\udf85\ud83c\udffc\ud83c\udf84\ud83c\udf85\ud83c\udffc\ud83c\udf84\ud83c\udf85\ud83c\udffc\ud83c\udf84",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Driver dies days after crash in Spartanburg County",
-      "link": "https://www.wspa.com/news/local-news/person-dies-days-after-spartanburg-county-crash/",
-      "published": "2026-12-07T01:40:51",
-      "description": "SPARTANBURG COUNTY, S.C. (WSPA) - One person has died days after a crash in Spartanburg County, according to the South Carolina Highway Patrol. Officials said the crash occurred on Thursday, December 3 on SC 85 Business near the intersection of SC 56. Authorities said a Lexus SUV, carrying a driver and two passengers, was traveling [...]",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Best place for boiled peanuts?",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229052601039532/",
-      "published": "2026-12-07T00:37:45",
-      "description": "Best place for boiled peanuts? \u2728",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Wendy\u2019s on S. Pine Street",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229019787709480/",
-      "published": "2026-12-06T23:49:41",
-      "description": "Wendy\u2019s on S. Pine Street does not have any burgers available.  \ud83d\ude15",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Thai Yall in Boiling Springs",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2229007507710708/",
-      "published": "2026-12-06T23:31:02",
-      "description": "Thai Yall in Boiling Springs is so good.  Love this Place!!! \u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\nIf you are in Boiling Springs area and haven\u2019t tried it you need to.",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
       "title": "Weather Update (12/6/26): Severe weather is possible across portions of SC this evening into tonight, with the potential...",
       "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0is5UCQh8rxGWhVJnyd4RS9FBWsyGET4ZDesAnxJVbwZkGkVPVdP3JsN4ZWoULDzUl",
       "published": "2026-12-06T22:36:08",
@@ -403,67 +634,11 @@
       "source": "City of Spartanburg (Facebook)"
     },
     {
-      "title": "There were some people out",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228947701050022/",
-      "published": "2026-12-06T21:57:25",
-      "description": "There were some people out in front of bp selling pupusas yesterday I think, does anyone know when they\u2019ll be back? I really wanna try some good ones",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "\u2018Tis the season for oysters",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228942001050592/",
-      "published": "2026-12-06T21:48:19",
-      "description": "\u2018Tis the season for oysters Rockefeller at Rockers Brewery.",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "The Flock Shop has the",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228854831059309/",
-      "published": "2026-12-06T19:43:39",
-      "description": "The Flock Shop has the best chicken and waffless. Mike's awesome.",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "One killed in Spartanburg shooting",
-      "link": "https://www.wspa.com/news/local-news/one-injured-in-spartanburg-shooting-4/",
-      "published": "2026-12-06T19:27:30",
-      "description": "Police are investigating a shooting in Spartanburg",
-      "source": "WSPA 7News"
-    },
-    {
-      "title": "Swing in Home Run Cafe",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228749237736535/",
-      "published": "2026-12-06T17:39:07",
-      "description": "Swing in Home Run Cafe Inman for a Sunday drink\u2026try our \u201cDirty Hot Chocolate\u201d! \n\nCurbside pick up available \u2614\ufe0f",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "New Flavor And fresh meals",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228653934412732/",
-      "published": "2026-12-06T15:54:47",
-      "description": "New Flavor And fresh meals ready to prepare for the week ahead flyer for the week and visuals whether do for our folks below!!\n\nLink is live lock in!!\n\nhttps://www.jotform.com/build/261507491066054/publish#preview",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
-      "title": "Mama Juana's restaurant. original photos.",
-      "link": "https://www.facebook.com/groups/SpartanburgEats/posts/2228638564414269/",
-      "published": "2026-12-06T15:39:35",
-      "description": "Mama Juana's restaurant. \noriginal photos.\n\nSancocho ( beef soup) \nBandeja paisa\nSpanish fried rice.\nMama Bowl\nTr\u00edo Tacos.\n\nFresh Food, home made.\n\n\ud83d\udccd1600 John B White Sr Blvd Behind Macdonalds. \nMamaJuanalf \n@destacar",
-      "source": "Spartanburg Eats (Facebook)"
-    },
-    {
       "title": "Come gather with the folks from Strong Towns Spartanburg on December 16th at Ciclops Cyderi & Brewery! \ud83c\udf7b We're taking a...",
       "link": "https://www.instagram.com/p/Dgi1SKitRJ3",
       "published": "2026-12-04T22:59:08",
       "description": "Come gather with the folks from Strong Towns Spartanburg on December 16th at Ciclops Cyderi & Brewery! \ud83c\udf7b\nWe're taking a break from our usual structured meetings to get together with our community and have some friendly competition with trivia night! All are welcome to join to either battle it out for some Strong Towns merch or just to mingle and get a drink.\n\nSome of our members will be bringing cookies to share, please feel free to bring a recipe of your own or simply bring your appetite! \ud83c\udf6a\n\nIf",
       "source": "Strong Towns Spartanburg (Instagram)"
-    },
-    {
-      "title": "On the Move: Kendall Nicholson",
-      "link": "https://upstatebusinessjournal.com/on-the-move/kendall-nicholson-2-2/",
-      "published": "2026-12-04T21:00:49",
-      "description": "Kendall Nicholson was promoted to client services supervisor with Infinity Marketing. The post On the Move: Kendall Nicholson appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
     },
     {
       "title": "If you're shopping for holiday gifts downtown, attending a holiday dinner at one of our downtown restaurants, attending...",
@@ -487,46 +662,11 @@
       "source": "OneSpartanburg, Inc. (Facebook)"
     },
     {
-      "title": "On the Move: Mark Waters",
-      "link": "https://upstatebusinessjournal.com/on-the-move/mark-waters/",
-      "published": "2026-12-04T16:00:45",
-      "description": "Mark Waters was promoted to chief technical officer with MetroConnects. The post On the Move: Mark Waters appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "Power Movement Pilates opening on Laurens Road in Greenville",
-      "link": "https://upstatebusinessjournal.com/retail-hospitality/power-movement-pilates-opening-on-laurens-road-in-greenville/",
-      "published": "2026-12-04T16:00:35",
-      "description": "It is the fitness chain's first location in South Carolina. The post Power Movement Pilates opening on Laurens Road in Greenville appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
       "title": "December's Miles with the Mayor will be a part of the Spartanburg Jaycees  Christmas Parade on Tuesday, December 8th! Mi...",
       "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0hmQZiYmE6qdaUNAfZNa1iJ9Kd7TT5sboFj2NiHUCacVY6Pza56yQT4LvVWQoctkal",
       "published": "2026-12-04T15:00:03",
       "description": "December's Miles with the Mayor will be a part of the Spartanburg Jaycees  Christmas Parade on Tuesday, December 8th! Miles with the Mayor participants will meet on Henry St. by Sugar & Spice at 5:45 PM to walk in the parade through the streets of Downtown Spartanburg with Mayor Jerome Rice!",
       "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "AnMed opens new medical centers in Seneca",
-      "link": "https://upstatebusinessjournal.com/healthcare/anmed-opens-new-medical-centers-in-seneca/",
-      "published": "2026-12-04T14:46:35",
-      "description": "The offices include primary care, pediatric care, physical therapy and urgent care. The post AnMed opens new medical centers in Seneca appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "New to the Street: Bank of Travelers Rest",
-      "link": "https://upstatebusinessjournal.com/new-to-the-street/bank-of-travelers-rest-simpsonville/",
-      "published": "2026-12-03T22:00:48",
-      "description": "Bank of Travelers Rest offers personal and business banking services, wealth management and mortgages. The post New to the Street: Bank of Travelers Rest appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
-    },
-    {
-      "title": "Planner: Networking events in the Upstate, December 2026",
-      "link": "https://upstatebusinessjournal.com/planner/planner-networking-events-in-the-upstate-december-2026/",
-      "published": "2026-12-03T21:00:49",
-      "description": "Check out the latest December networking events in the Upstate. The post Planner: Networking events in the Upstate, December 2026 appeared first on UPSTATE BUSINESS JOURNAL .",
-      "source": "Upstate Business Journal"
     },
     {
       "title": "Bring the whole family out to tonight's sensory-friendly Santa on the Square! You'll leave with a great holiday photo an...",
@@ -711,13 +851,6 @@
       "source": "OneSpartanburg, Inc. (Facebook)"
     },
     {
-      "title": "Happy Thanksgiving! We hope you have a safe and wonderful holiday with friends, family, and community! As a reminder, Ci...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid024nQWENicAdB5EdRW2UTNjRhSERx7UMPKM2vETYczZSwB9spx57z1zhtax5Eaeivgl",
-      "published": "2026-11-26T13:00:04",
-      "description": "Happy Thanksgiving! We hope you have a safe and wonderful holiday with friends, family, and community! As a reminder, City offices will be closed today and tomorrow, and will reopen on Monday, November 30th. Our Solid Waste Thanksgiving Pick-Up Schedule will change to the following: -Regular Thursday pick-up will be on Friday, November 27th -Regular Friday pick-up will be on Saturday, November 28th",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
       "title": "\ud83c\udf42 Our offices gathered for Thanksgiving lunches to share a meal and spend some time together before the holiday season....",
       "link": "https://www.instagram.com/p/DgNDhCshiKc",
       "published": "2026-11-26T12:00:10",
@@ -732,32 +865,11 @@
       "source": "OneSpartanburg, Inc. (Facebook)"
     },
     {
-      "title": "The community is invited to celebrate Arbor Day in the City of Spartanburg coming up next Friday, December 4th at 9 AM a...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0c7zQHN2ncgQUXANdAJd8yMxFJ8df6S3qJbZTwYWVq45rKz6KRRUw7KwzDYGZoGwnl",
-      "published": "2026-11-25T19:00:03",
-      "description": "The community is invited to celebrate Arbor Day in the City of Spartanburg coming up next Friday, December 4th at 9 AM at Duncan Park. \ud83c\udf33 Mayor Jerome Rice will read a proclamation, and guest speakers will speak to the impact of tree loss and the City's efforts to recover lost tree canopy in the Hurricane Helene aftermath.",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "\ud83d\ude92 SPARTANBURG, HELP US WELCOME TRUCK 61! \ud83d\ude92 It's time to celebrate! The Spartanburg City Fire Department is welcoming a...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid026gGhLFyt7HCy1H45VEn55cam2zmKhAtQPt37aYspAYHXKGknCh4jfV4EQaL8CmDPl",
-      "published": "2026-11-25T17:05:46",
-      "description": "\ud83d\ude92 SPARTANBURG, HELP US WELCOME TRUCK 61! \ud83d\ude92 It's time to celebrate! The Spartanburg City Fire Department is welcoming a new addition to our fleet, and we want our community to be part of the excitement! Join us for the official Push-In Ceremony! \ud83d\udcc5 December 1st \u23f0 10:00 AM \ud83d\udccd 450 Wofford Street, Spartanburg, SC Bring the family, meet your local firefighters, and get an up-close look at Tiller Truck 61! Refreshments will be served. Everyone is welcome! We look forward to celebrating with you, Spartan",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
       "title": "Our Johnston Design Group team had a great time celebrating 20 years of trail connections at Conestee Nature Preserve!...",
       "link": "https://m.facebook.com/johnstondesigngroup/posts/pfbid0ByNTp9ZCGrHfMZGH39vLR8RBxSx5KZRowJLTgXwrTRd5u4MunnQ6AkCsxwzBUjJ6l",
       "published": "2026-11-25T16:49:02",
       "description": "Our Johnston Design Group team had a great time celebrating 20 years of trail connections at Conestee Nature Preserve! From the Goose Chase scavenger hunt to live bluegrass music and food trucks, it was a wonderful day spent outdoors with our community. We're proud to be a partner of Conestee Nature Preserve and to support its mission of connecting people with nature. Congratulations to everyone at Conestee on 20 years, and thank you for all you do for Greenville. Here's to the next 20! Learn mo",
       "source": "Johnston Design Group (Facebook)"
-    },
-    {
-      "title": "Santa Claus is comin' to town for Santa on the Square starting next week! \ud83c\udf85 Santa will be on Morgan Square every Thursd...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0moDm5dyVffuKrfStkexeBdXp4g49odQ37D9Q9t8QUZrfAutH5AakLQzTh9X7fs8yl",
-      "published": "2026-11-25T15:00:04",
-      "description": "Santa Claus is comin' to town for Santa on the Square starting next week! \ud83c\udf85 Santa will be on Morgan Square every Thursday through December 17th from 5:00 PM-7:00 PM for Santa on the Square! Our first Santa on the Square (next Thursday, December 3rd) is a special sensory-friendly edition! FREE photos with Santa, hot chocolate, crafts, and festive lights are a wonderful way to make memories and enjoy one of our fun annual holiday traditions on Morgan Square in Downtown Spartanburg!",
-      "source": "City of Spartanburg (Facebook)"
     },
     {
       "title": "Leadership That Shapes the Future of Learning  Congratulations to Michael Chewning, Principal and K-12 Segment Leader at...",
@@ -774,46 +886,11 @@
       "source": "SeamonWhiteside (Instagram)"
     },
     {
-      "title": "The Sounds of Diversity Choir & Orchestra are BACK for the 2027 Dr. Martin Luther King Jr. Unity Celebration! We have pa...",
-      "link": "https://www.facebook.com/reel/1169935998876685/",
-      "published": "2026-11-24T20:01:13",
-      "description": "The Sounds of Diversity Choir & Orchestra are BACK for the 2027 Dr. Martin Luther King Jr. Unity Celebration! We have partnered with Spartanburg Philharmonic to revive the Sounds of Diversity Choir & Orchestra, one of our most popular Unity Week features. This ensemble has long represented the power of music to unite people across cultures, generations, and communities. Join us in making music together. Find out more and sign up to participate at https://www.spartanburgphilharmonic.org/soundsofd",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
       "title": "The 32nd Annual A Dickens of a Christmas is just ONE WEEK away \ud83c\udf84\u2728 Join City of Spartanburg on Tuesday, December 1, from...",
       "link": "https://m.facebook.com/downtownspartanburgsc/posts/pfbid0L9T98hDkVMH1bH7trRmhjn83BSxSazm5szBjzgdjfTWnaQdxGBgyQQ9CpR2MQssFl",
       "published": "2026-11-24T18:06:15",
       "description": "The 32nd Annual A Dickens of a Christmas is just ONE WEEK away \ud83c\udf84\u2728 Join City of Spartanburg on Tuesday, December 1, from 6\u20139 PM in Downtown Spartanburg for an evening filled with Victorian holiday charm and festive fun! Best of all? It\u2019s FREE to attend! Bring the family, dress up in your favorite Victorian-inspired attire, and get ready to kick off the holiday season with one of Spartanburg\u2019s favorite traditions. We\u2019ll see you there! \u2744\ufe0f #downtownspartanburg #experiencespartanburg #spartanburgsc",
       "source": "Downtown Spartanburg SC (Facebook)"
-    },
-    {
-      "title": "Dickens of a Christmas will be here in one week, Tuesday, December 1st from 6 PM until 9 PM in Downtown Spartanburg. \ud83c\udf84...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0umwgb79VKy3AFDh4qkQXWppK9Qe4xwucH5dJ24KRjajdCSQv33xZZPmYtrvUGh47l",
-      "published": "2026-11-24T15:00:07",
-      "description": "Dickens of a Christmas will be here in one week, Tuesday, December 1st from 6 PM until 9 PM in Downtown Spartanburg. \ud83c\udf84 We're excited to ring in the holiday season with you--what's your favorite part of Dickens of a Christmas? Let us know in the comments for a chance to win a prize!!",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "Tonight's City Council meeting will be livestreamed at the link below starting at 5:30pm:",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02oPPhpznv6fbPZDtbSiHgz5DSTXdPpxVhMEuuFjdB5JLbvpttWRbNtvhPVZUV15gGl",
-      "published": "2026-11-23T22:22:19",
-      "description": "Tonight's City Council meeting will be livestreamed at the link below starting at 5:30pm:",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "As we celebrate the 40th anniversary of MLK Unity Week, we invite you to help us reflect on four decades of progress, mi...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid02CLEA9vtgeHEoBXHyGHnE4dToYG9azhRLEHDbkaZprJjsxj3ghYm7ng4JyWQ3NTChl",
-      "published": "2026-11-23T19:00:03",
-      "description": "As we celebrate the 40th anniversary of MLK Unity Week, we invite you to help us reflect on four decades of progress, milestones, and meaningful moments that have helped shape our community. Inspired by Dr. Martin Luther King Jr.\u2019s vision of the Beloved Community\u2014a community rooted in justice, equality, opportunity, economic inclusion, and love for all\u2014we want to recognize the people, events, and achievements that have made a lasting impact on Spartanburg and the surrounding area. From major eco",
-      "source": "City of Spartanburg (Facebook)"
-    },
-    {
-      "title": "City Council will meet today at 5:30 PM at the Spartanburg County Council Chambers, 366 N Church St. As a reminder, thos...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid022d96QyUhyJszvwxT3Yx5JqUik2QFwN7CwtFTqmiDFrkhJkXphHjNf4QzKhVroSG3l",
-      "published": "2026-11-23T14:00:09",
-      "description": "City Council will meet today at 5:30 PM at the Spartanburg County Council Chambers, 366 N Church St. As a reminder, those wishing to speak during the public comment portion of any Spartanburg City Council meeting must complete and submit the following form located on the city website in advance, no later than 12 p.m. (noon) on the date of the meeting in question: https://www.cityofspartanburg.org/\u2026/City-Council-Citizen-Ap\u2026. Those who are unable to fill out the form may contact the City Clerk at ",
-      "source": "City of Spartanburg (Facebook)"
     },
     {
       "title": "New City/County Government Center",
@@ -828,13 +905,6 @@
       "published": "2026-11-22T22:13:47",
       "description": "A bit tough to see, but framing is going up for the 5th floor restaurant space:  Brick work nearly complete on the small wall:  New scaffolding at the corner of the office building:",
       "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "Update from Spartanburg Water: The boil water advisory has been lifted for all customers.9:30 AM, Nov. 22 UPDATE; Sparta...",
-      "link": "https://m.facebook.com/spartanburg.sc/posts/pfbid0VaGLXkG1KBqMgudwL4giURMbpt1wDgFeszVRdNziCqF1KjoEZpFgSriCQq5hG6hBl",
-      "published": "2026-11-22T14:41:03",
-      "description": "Update from Spartanburg Water: The boil water advisory has been lifted for all customers. 9:30 AM, Nov. 22 UPDATE; Spartanburg Water Repeals Systemwide Boil Water Advisory Spartanburg Water has officially repealed the systemwide Boil Water Advisory for all Spartanburg Water System customers, including our wholesale customers with Metro B, Town of Jonesville and LCF (Liberty Chesnee Fingerville). Bacteriological samples were collected and analyzed by Spartanburg Water\u2019s SCDES certified laboratory",
-      "source": "City of Spartanburg (Facebook)"
     },
     {
       "title": "For November\u2019s Small Business Spotlight, we\u2019re at Needlepoint Lane \ud83e\uddf5\ud83c\udf42 If you\u2019ve been looking for a new hobby, a creati...",
@@ -1047,13 +1117,6 @@
       "source": "Walking Spartan (Substack)"
     },
     {
-      "title": "MYTH: FILOTs are not necessary and are a tool designed to kick back money to big businesses. FACT: The S.C. Constitution...",
-      "link": "https://www.facebook.com/reel/1485993200152552/",
-      "published": "2026-11-11T19:08:24",
-      "description": "MYTH: FILOTs are not necessary and are a tool designed to kick back money to big businesses. FACT: The S.C. Constitution, and therefore state tax policy, would be difficult to change. That\u2019s why FILOTs have become a necessary part of not only economic development but community financial health.",
-      "source": "OneSpartanburg, Inc. (Facebook)"
-    },
-    {
       "title": "Looking for a spot to add to your downtown Spartanburg dining list? Put The Flying Biscuit Cafe at the top! \u2600\ufe0f Serving u...",
       "link": "https://m.facebook.com/downtownspartanburgsc/posts/pfbid0qExZpzepBV6p2mV8gLiMaq3zKVVwV5Uhppv29Gfa2jHEq7UUb6xLzzaNMmKLP1Hsl",
       "published": "2026-11-11T16:09:52",
@@ -1101,146 +1164,6 @@
       "published": "2026-11-09T22:00:10",
       "description": "Taking aim at a Lowcountry tradition! \ud83c\udfaf\n \nLast Wednesday, SW+ joined the fun at the 63rd Annual Goldbug Island Turkey Shoot! This longtime Mount Pleasant tradition has been bringing the community together since 1963, raising more than $665,000 for local charities along the way.\n \nAfter more than 10 years of participating, we're proud to continue sponsoring this event and supporting the organizations making a difference East of the Cooper!\n\n@goldbug_turkeyshoot \n\n#SWpeople #weshootforcharity #gol",
       "source": "SeamonWhiteside (Instagram)"
-    },
-    {
-      "title": "Join us this Wednesday where we will be joined by Taylor Emmons of Tailored Impact and talk about art as civic infrastru...",
-      "link": "https://www.instagram.com/p/DfflvC-o24T",
-      "published": "2026-11-08T20:14:11",
-      "description": "Join us this Wednesday where we will be joined by Taylor Emmons of Tailored Impact and talk about art as civic infrastructure!",
-      "source": "Strong Towns Spartanburg (Instagram)"
-    },
-    {
-      "title": "Downtown Projects & Developments",
-      "link": "https://forum.urbanplanet.org/topic/33746-downtown-projects-developments/?do=findComment&comment=2000230",
-      "published": "2026-11-06T21:23:00",
-      "description": "Monkee's of Spartanburg announced on their IG that they will open a store at 154 Magnolia in Spring 2027.  This is the spot next to Downtown Pizza.  Monkee's is a women's clothing boutique franchise that seems to be quite popular.  Magnolia Street might be the best street in town right now.  Almost every storefront is occupied (including upper floors and basements), and there's tons of variety.",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "OneSpartanburg, Inc. Posted",
-      "link": "https://m.facebook.com/events/2077136676322064/",
-      "published": "2026-11-06T21:14:17",
-      "description": "",
-      "source": "OneSpartanburg, Inc. (Facebook)"
-    },
-    {
-      "title": "YOUR PENNY AT WORK: PROGRESS UPDATE Spartanburg County's voter-approved Penny Tax is funding 577 road improvement projec...",
-      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid02fiF1wRZZPoAoU5A1RHdRNXktycsmJdwhz5KBS9NcUqoG9eqbYgZEM78TUreggsxQl",
-      "published": "2026-11-06T15:31:07",
-      "description": "YOUR PENNY AT WORK: PROGRESS UPDATE Spartanburg County's voter-approved Penny Tax is funding 577 road improvement projects across the county as part of a six-year program running from 2024 through 2030. With projects scheduled throughout the six-year period, here's where things stand today: \u2705 149 Complete: Road improvements are finished. \ud83d\udea7 45 Under Construction: Work is actively underway. \ud83d\udccb 76 Awarded: Contractors have been selected, moving projects closer to construction. \ud83d\udccd 307 Planned: Project",
-      "source": "OneSpartanburg, Inc. (Facebook)"
-    },
-    {
-      "title": "Delaney\u2019s is always a good idea \ud83d\ude42\u200d\u2195\ufe0f #downtownspartanburgsc #experiencespartanburg #spartanburgsc",
-      "link": "https://www.facebook.com/reel/1444742983850113/",
-      "published": "2026-11-06T02:03:06",
-      "description": "Delaney\u2019s is always a good idea \ud83d\ude42\u200d\u2195\ufe0f #downtownspartanburgsc #experiencespartanburg #spartanburgsc",
-      "source": "Downtown Spartanburg SC (Facebook)"
-    },
-    {
-      "title": "Our Charleston office is growing, and we've got eight new faces to introduce! \ud83d\udc4b With backgrounds ranging from civil eng...",
-      "link": "https://www.instagram.com/p/DfYDft1Eb3Y",
-      "published": "2026-11-05T22:00:14",
-      "description": "Our Charleston office is growing, and we've got eight new faces to introduce! \ud83d\udc4b\n \nWith backgrounds ranging from civil engineering and construction to hospitality, this group brings a great mix of experience, fresh ideas, and new energy to SW+.\n \nSwipe through to get to know the newest additions to our Charleston crew!\n\n#SWpeople #charlestonsc #newhires",
-      "source": "SeamonWhiteside (Instagram)"
-    },
-    {
-      "title": "Historic Intown Neighborhoods",
-      "link": "https://forum.urbanplanet.org/topic/25387-historic-intown-neighborhoods/?do=findComment&comment=2000111",
-      "published": "2026-11-05T20:39:04",
-      "description": "I would like to see smaller single story homes built close to downtown/Converse Heights/Duncan Park for us boomers. At least town homes with a master on the main floor.",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "Woodruff is home to a growing downtown and some exciting new devleopments, including a growing downtown and increased ou...",
-      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid0wNm86ApeFeGZ4E4t9bVEfFVLdBpMoZVUKLaHRkX2WnemwyQwFneWAyn5SosyS1RJl",
-      "published": "2026-11-05T14:25:05",
-      "description": "Woodruff is home to a growing downtown and some exciting new devleopments, including a growing downtown and increased outdoor amenities, like Riverbend Athletic Complex. Join us for a Caffeinated Conversations with Woodruff City Manager Lee Bailey and hear what's new and what's next in Woodruff. https://web.onespartanburginc.com/atlas/events/10647/details",
-      "source": "OneSpartanburg, Inc. (Facebook)"
-    },
-    {
-      "title": "Historic Intown Neighborhoods",
-      "link": "https://forum.urbanplanet.org/topic/25387-historic-intown-neighborhoods/?do=findComment&comment=2000051",
-      "published": "2026-11-05T12:52:36",
-      "description": "I am hoping if the Oslo townhomes sell well then it will generate interest in a developer purchasing the Fairview on Main parcel.",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "The moment we\u2019ve been waiting to share! Byron Jefferies of Johnston Design Group (JDG) & Clemson University being honore...",
-      "link": "https://m.facebook.com/johnstondesigngroup/posts/pfbid02FKXvDbSqcbuQuaXHRxV2CoPcj3MwZKBd2tPFbSC4mAC8XX58MXCX1F4tzEm6W5xEl",
-      "published": "2026-11-04T20:47:28",
-      "description": "The moment we\u2019ve been waiting to share! Byron Jefferies of Johnston Design Group (JDG) & Clemson University being honored as a 2026 SCBIZ Emerging Leaders Under 40 honoree in Columbia. One of 100 rising leaders recognized across South Carolina, and we couldn\u2019t be prouder. Congratulations again, Byron! #SCBIZ #EmergingLeadersUnder40 #Clemson #SouthCarolina#johnstondesigngroup#greenvillesc",
-      "source": "Johnston Design Group (Facebook)"
-    },
-    {
-      "title": "MYTH: FILOTs are given to any business asking for a tax incentive. FACT: Tax breaks through FILOT agreements are not giv...",
-      "link": "https://m.facebook.com/OneSpartanburgInc/posts/pfbid021y8BKEyrht9ZwXQ68FvhV4gbHsqHQEXhNsSncCRPdbTYd2s57MLY9CxtJ1Hk3Hx2l",
-      "published": "2026-11-04T14:38:13",
-      "description": "MYTH: FILOTs are given to any business asking for a tax incentive. FACT: Tax breaks through FILOT agreements are not given to every project and are instead part of a toolkit designed to keep South Carolina competitive with industrial tax rates in neighboring states, enabling us to recruit jobs and new investment into our communities.",
-      "source": "OneSpartanburg, Inc. (Facebook)"
-    },
-    {
-      "title": "Big plans are taking shape for Georgetown's waterfront! SW+ is leading the master planning efforts for the redevelopment...",
-      "link": "https://www.instagram.com/p/DfS9UqynDZW",
-      "published": "2026-11-03T22:30:05",
-      "description": "Big plans are taking shape for Georgetown's waterfront!\n \nSW+ is leading the master planning efforts for the redevelopment of Georgetown County's 46-acre former port site, with community input at the heart of the process. Through public listening sessions, we're hearing directly from residents about their vision for the waterfront and how to bring new life to this historic site.\n \nRead more about the project and the importance of community engagement in shaping its future at the link in our bio!",
-      "source": "SeamonWhiteside (Instagram)"
-    },
-    {
-      "title": "Clay Johnson on Hannon Court, Creating Opportunities for Local Musicians, and Our Town Collective",
-      "link": "https://walkingspartan.substack.com/p/clay-johnson-on-hannon-court-creating-c1b",
-      "published": "2026-11-03T19:41:46",
-      "description": "",
-      "source": "Walking Spartan (Substack)"
-    },
-    {
-      "title": "We\u2019re celebrating an exciting win! The Daniel renovation has been named an AIA South Carolina People\u2019s Choice Award winn...",
-      "link": "https://www.instagram.com/p/DfSTeTNEeMi",
-      "published": "2026-11-03T16:24:24",
-      "description": "We\u2019re celebrating an exciting win!\n \nThe Daniel renovation has been named an AIA South Carolina People\u2019s Choice Award winner. We\u2019re proud to see this project recognized and grateful to the partners whose collaboration helped bring it to life.\n\n@aiasouthcarolina\n@duneancapital\n@naiearlefurman\n@harper_gc\n@seamonwhiteside\n@alfredwilliams_carolinas\n@theheirloomcompanies\n@firewaterphotography",
-      "source": "SeamonWhiteside (Instagram)"
-    },
-    {
-      "title": "Expand the Supply of Housing, a Code Spartanburg Brief",
-      "link": "https://walkingspartan.substack.com/p/expand-the-supply-of-housing-a-code",
-      "published": "2026-11-02T20:51:39",
-      "description": "Hi y\u2019all! Code Spartanburg is officially in full swing. This is an effort to take our city\u2019s existing zoning code , the current downtown code , and the 2023 Comprehensive Plan and bring the code more in alignment with the city\u2019s goals. This process will take approximately 16 months to complete. There will be many opportunities to share ideas and feedback throughout. You can get information and sign up for updates on the Code Spartanburg website . Thanks for reading The Walking Spartan! Subscribe",
-      "source": "Walking Spartan (Substack)"
-    },
-    {
-      "title": "New City/County Government Center",
-      "link": "https://forum.urbanplanet.org/topic/121257-new-citycounty-government-center/?do=findComment&comment=1999806",
-      "published": "2026-11-02T14:05:28",
-      "description": "The Bicycle and Pedestrian Committee just were told that we have a room for our meetings booked at Dr. TK Gregg from Nov. 2026 to 2027, with us likely being able to move into a room at the joint complex after. That really put into perspective for me how close relatively this project will be complete.",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "New City/County Government Center",
-      "link": "https://forum.urbanplanet.org/topic/121257-new-citycounty-government-center/?do=findComment&comment=1999781",
-      "published": "2026-11-02T03:34:29",
-      "description": "Concrete ceiling for the plaza retail space / floor for the apartments ready to be poured, and Blue Moon floor ready to be poured:",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "The Grain District",
-      "link": "https://forum.urbanplanet.org/topic/51116-the-grain-district/?do=findComment&comment=1999780",
-      "published": "2026-11-02T03:28:33",
-      "description": "Apartments base along Spring Street:",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "Northside Developments",
-      "link": "https://forum.urbanplanet.org/topic/53313-northside-developments/?do=findComment&comment=1999778",
-      "published": "2026-11-02T03:10:52",
-      "description": "Construction is underway on Pearl Street Townhomes.",
-      "source": "Urban Planet Spartanburg"
-    },
-    {
-      "title": "Historic Intown Neighborhoods",
-      "link": "https://forum.urbanplanet.org/topic/25387-historic-intown-neighborhoods/?do=findComment&comment=1999777",
-      "published": "2026-11-02T02:27:00",
-      "description": "Thankfully, the failed Fairview on Main townhome site next to Converse University is up for sale.  Hopefully a competent developer buys it and actually builds something there.",
-      "source": "Urban Planet Spartanburg"
     }
   ]
 }
